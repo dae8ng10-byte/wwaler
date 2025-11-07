@@ -1,0 +1,75 @@
+/* ... 기존 style.css 내용 유지 ... */
+
+/* 미션 모달 스타일 추가 */
+.modal {
+    display: none; /* 기본 숨김 */
+    position: fixed;
+    z-index: 100;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.7); /* 반투명 배경 */
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 5% auto; /* 화면 중앙 배치 */
+    padding: 30px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 600px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    text-align: left;
+}
+
+.close-button {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close-button:hover,
+.close-button:focus {
+    color: #000;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.historical-data-box {
+    background-color: #e6f7ff;
+    border-left: 5px solid #007bff;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 5px;
+}
+
+#historical-data {
+    font-size: 0.95em;
+    color: #333;
+    white-space: pre-wrap; /* 줄바꿈 유지 */
+}
+
+#quiz-answer {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.feedback {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.feedback.correct {
+    color: #28a745;
+}
+
+.feedback.incorrect {
+    color: #dc3545;
+}

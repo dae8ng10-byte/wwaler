@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>제주 역사 초월: 타임라인 워커스</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>⏳ 제주 역사 초월: 타임라인 워커스 🏃‍♀️</h1>
+        <p>역사적 그림자를 수집하고, 제주 불멸의 정신을 완성하세요.</p>
+    </header>
+
+    <main>
+        <section id="project-intro">
+            <h2>프로젝트 개요</h2>
+            <p>특정 역사적 시기의 상징적인 장소를 방문하며, 각 시대에 숨겨진 '역사적 그림자’를 수집하는 런케이션 기반의 몰입형 학습 경험입니다.</p>
+        </section>
+
+        <hr>
+
+        <section id="mission-status">
+            <h2>미션 진행 상황</h2>
+            <div class="shadow-collection">
+                <div id="shadow-1" class="shadow-item">
+                    <h3>탐라국 시대: 주체성의 그림자</h3>
+                    <p class="location">장소: 삼성혈, 제주목 관아</p>
+                    <div class="status-indicator incomplete">미수집</div>
+                </div>
+                <div id="shadow-2" class="shadow-item">
+                    <h3>일제강점기: 저항의 그림자</h3>
+                    <p class="location">장소: 해녀 박물관, 해녀 항일운동지</p>
+                    <div class="status-indicator incomplete">미수집</div>
+                </div>
+                <div id="shadow-3" class="shadow-item">
+                    <h3>4.3 사건: 침묵의 그림자</h3>
+                    <p class="location">장소: 4.3 평화공원, 유적지</p>
+                    <div class="status-indicator incomplete">미수집</div>
+                </div>
+            </div>
+            <button id="trigger-next-mission" onclick="triggerNextMission()">다음 '미수집' 그림자 미션 시작</button>
+        </section>
+
+        <hr>
+
+        <section id="final-artifact">
+            <h2>✨ 최종 아티팩트: 제주 불멸의 정신</h2>
+            <div id="artifact-display">
+                <p class="message">세 시대의 '역사적 그림자'를 모두 모으면, **'제주 불멸의 정신'**이 여기에 나타납니다.</p>
+            </div>
+            <button id="view-ar-exhibition" disabled>AR 전시회 경험하기</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 제주 역사 초월 '타임라인 워커스' 프로젝트</p>
+    </footer>
+
+    <div id="mission-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button" onclick="closeModal()">&times;</span>
+            <h3 id="modal-title"></h3>
+            <p class="mission-guide">당신은 **<span id="modal-location"></span>**에 도착했습니다. **'역사적 그림자'**가 눈 앞에 나타납니다. 그림자를 스캔하려면 아래 사료를 학습하고 질문에 답하세요.</p>
+            
+            <div class="historical-data-box">
+                <h4>📜 현장 사료 (Historical Data)</h4>
+                <p id="historical-data"></p>
+            </div>
+
+            <h4>🔍 역사적 질문</h4>
+            <p id="mission-question"></p>
+            <input type="text" id="quiz-answer" placeholder="정답을 입력하세요 (띄어쓰기 없이)">
+            <button onclick="submitQuiz()">그림자 스캔 시도</button>
+            <p id="quiz-feedback" class="feedback"></p>
+        </div>
+    </div>
+</body>
+</html>
